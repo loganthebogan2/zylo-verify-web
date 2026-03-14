@@ -273,6 +273,6 @@ app.get("/callback", async (req, res) => {
   }
 });
 
-app.listen(PORT, () => {
-  console.log(`Verify site running on port ${PORT}`);
+app.listen(process.env.PORT || 10000, "0.0.0.0", () => {
+  console.log(`Verify site running on port ${process.env.PORT || 10000}`);
 });
